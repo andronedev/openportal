@@ -1,0 +1,12 @@
+{
+	"id": "stillwatch-wx",
+	"name": "Stillwatch WX",
+	"packageName": "dev.portal.weather",
+	"description": "A calm, always-on weather face for Meta Portal with forecasts, animated radar, and severe-weather alerts",
+	"category": "utility",
+	"version": "latest",
+	"source": "github",
+	"repo": "thatchmanai/stillwatch-wx",
+	"downloadUrl": "https://github.com/thatchmanai/stillwatch-wx/releases/latest",
+	"iconUrl": "https://raw.githubusercontent.com/thatchmanai/stillwatch-wx/master/docs/icon.png"
+}
