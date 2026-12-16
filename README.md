@@ -51,4 +51,6 @@ React, Vite, TypeScript, Tailwind and [ya-webadb](https://github.com/yume-chan/y
 
 Meta [officially opened ADB](https://developers.meta.com/horizon/blog/build-apps-for-portal-with-ai/) on Portal. OpenPortal only uses public ADB commands: no exploit, no root, no bootloader unlock. Screen mirroring ships the [scrcpy](https://github.com/Genymobile/scrcpy) server (v2.3, Apache‑2.0), pushed on demand and never modifying the device.
 
+How Meta stripped the Portal down and how the community brought it back, from firmware dumps to open source apps: [the story on my blog](https://blog.androne.dev/en/facebook-portal).
+
 MIT licensed.
