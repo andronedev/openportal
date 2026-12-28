@@ -1,0 +1,12 @@
+{
+	"id": "headlines",
+	"name": "Headlines",
+	"packageName": "dev.portal.headlines",
+	"description": "A calm, always-on news face for Meta Portal: headlines from feeds you choose, over blurred photo backdrops",
+	"category": "utility",
+	"version": "latest",
+	"source": "github",
+	"repo": "thatchmanai/headlines",
+	"downloadUrl": "https://github.com/thatchmanai/headlines/releases/latest",
+	"iconUrl": "https://raw.githubusercontent.com/thatchmanai/headlines/main/docs/icon.png"
+}
